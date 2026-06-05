@@ -15,7 +15,7 @@ export default function Portfolio() {
       description: "Deploiement d'un SOC complet sur reseau LAN physique. SIEM Splunk Enterprise + Sysmon SwiftOnSecurity + Universal Forwarder macOS. Dashboard temps reel, simulation MITRE ATT&CK T1059.001, detection et alerte Severity HIGH.",
       tech: ['Splunk', 'Sysmon', 'MITRE ATT&CK', 'SPL', 'Windows Security', 'Blue Team'],
       mitre: 'T1059.001',
-      repo: 'https://github.com/quentink7/soc-splunk-lab',
+      repo: 'https://github.com/quentink7/SOC--splunk-lab',
     },
     {
       id: 2,
