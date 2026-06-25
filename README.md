@@ -1,70 +1,58 @@
-# Getting Started with Create React App
+# 🛡️ Portfolio SOC - Application React Cybersecurity
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Ce projet est un **portfolio interactif développé avec React**, centré sur la cybersécurité, en particulier le rôle de **SOC Analyst / Blue Team**.
 
-## Available Scripts
+Il présente des projets pratiques réalisés en environnement de laboratoire (home lab) ainsi que des compétences techniques en cybersécurité.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🎯 Objectif du projet
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Ce portfolio a pour objectif de :
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Présenter des compétences pratiques en cybersécurité (SOC / Blue Team)
+Montrer des projets concrets réalisés en home lab
+Servir de support pour candidatures (stage, emploi SOC Analyst)
+Mettre en valeur des compétences en React et développement web
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🚀 Fonctionnalités
 
-### `npm run build`
+- Interface moderne type dashboard SOC
+- Présentation de projets cybersécurité réels
+- Filtrage des projets par catégorie
+- Design sombre professionnel (style SOC)
+- Section compétences techniques
+- Section contact professionnelle
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🧰 Technologies utilisées
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- React (Create React App)
+- JavaScript (ES6+)
+- TailwindCSS
+- Lucide React (icônes)
+- Git & GitHub
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 👤 Auteur
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Quentin Kabore
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+GitHub : https://github.com/quentink7
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+LinkedIn : https://linkedin.com/in/quentin-kabore-a247b619a
 
-## Learn More
+Email : kquentin270@gmail.com
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🚀 Installation et lancement du projet
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash id="p1q8lm"
+git clone https://github.com/quentink7/portfolio-soc.git
+cd portfolio-soc
+npm install
+npm start
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
